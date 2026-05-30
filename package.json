@@ -1,0 +1,29 @@
+{
+  "name": "ti-fighters-unix",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext ts,tsx"
+  },
+  "dependencies": {
+    "howler": "^2.2.4",
+    "mitt": "^3.0.1",
+    "phaser": "^3.88.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/howler": "^2.2.12",
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.1",
+    "eslint": "^9.9.0",
+    "jimp": "^1.6.1",
+    "typescript": "^5.5.3",
+    "vite": "^5.4.1"
+  }
+}
